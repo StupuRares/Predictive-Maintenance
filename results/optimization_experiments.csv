@@ -1,0 +1,6 @@
+exp_name,epochs,batch_size,lr,dropout,h1,h2,h3,class_weight,callbacks,val_accuracy,val_f1_macro,train_time_sec,model_path,history_path
+baseline_like,10,32,0.001,0.5,16,8,4,0,0,0.9599814585908528,0.6938747456327307,19.857419967651367,models/exp_baseline_like.h5,results/history_baseline_like.csv
+exp1_lr_1e-4,30,32,0.0001,0.2,64,32,16,1,1,0.9789864029666254,0.9445997220331712,58.74147081375122,models/exp_exp1_lr_1e-4.h5,results/history_exp1_lr_1e-4.csv
+exp2_batch_64,30,64,0.001,0.2,64,32,16,1,1,0.9956736711990112,0.9870802472454364,32.86413049697876,models/exp_exp2_batch_64.h5,results/history_exp2_batch_64.csv
+exp3_bigger_net,30,32,0.001,0.2,128,64,32,1,1,0.99466934487021,0.9885034068623294,36.09732794761658,models/exp_exp3_bigger_net.h5,results/history_exp3_bigger_net.csv
+exp4_dropout_0_3,30,32,0.001,0.3,64,32,16,1,1,0.9937422744128553,0.9847384064446199,59.29089570045471,models/exp_exp4_dropout_0_3.h5,results/history_exp4_dropout_0_3.csv

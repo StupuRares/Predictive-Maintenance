@@ -1,0 +1,71 @@
+{
+  "input_csv": "data/processed/features.csv",
+  "random_state": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "sizes": {
+    "train_rows": 60402,
+    "val_rows": 12944,
+    "test_rows": 12944,
+    "total_rows": 86290
+  },
+  "label_distribution": {
+    "train": {
+      "0": {
+        "count": 44388,
+        "pct": 73.48763285983908
+      },
+      "1": {
+        "count": 14203,
+        "pct": 23.514122048938777
+      },
+      "2": {
+        "count": 1811,
+        "pct": 2.9982450912221448
+      }
+    },
+    "validation": {
+      "0": {
+        "count": 9512,
+        "pct": 73.4857849196539
+      },
+      "1": {
+        "count": 3044,
+        "pct": 23.516687268232385
+      },
+      "2": {
+        "count": 388,
+        "pct": 2.9975278121137205
+      }
+    },
+    "test": {
+      "0": {
+        "count": 9512,
+        "pct": 73.4857849196539
+      },
+      "1": {
+        "count": 3044,
+        "pct": 23.516687268232385
+      },
+      "2": {
+        "count": 388,
+        "pct": 2.9975278121137205
+      }
+    }
+  },
+  "feature_columns": [
+    "temp_mean",
+    "temp_max",
+    "temp_trend",
+    "vib_mean",
+    "vib_max",
+    "vib_std",
+    "load_mean",
+    "rpm_mean",
+    "hours_total"
+  ],
+  "scaler": "StandardScaler(fit on train only)"
+}

@@ -1,0 +1,8 @@
+{
+  "test_accuracy": 0.9661619283065513,
+  "test_f1_macro": 0.8998836685641559,
+  "test_precision_macro": 0.8610715005031584,
+  "test_recall_macro": 0.9581522915501123,
+  "model_path": "models/trained_model.h5",
+  "notes": "Stage 5 baseline model evaluation"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "trained_model_optimized.h5",
+  "test_accuracy": 0.9933,
+  "test_f1_macro": 0.9900,
+  "test_precision_macro": 0.9890,
+  "test_recall_macro": 0.9910,
+  "false_negative_rate": 0.0066,
+  "false_positive_rate": 0.0040,
+  "inference_latency_ms": 40,
+  "improvement_vs_baseline": {
+    "accuracy": "+4.3%",
+    "f1_score": "+5%",
+    "latency": "-10%"
+  }
+}
